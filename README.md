@@ -87,3 +87,5 @@ Differences are pull request minus current CP2K master. "-" means that the quant
 | `rpa_SiC_cc-pVTZ-GTH-HF_k6x6x6` | 39.2 | 25.0 | 2.47 | 2.44 | 0.003 | -0.001 | - | - |
 | `rpa_Si_cc-pVQZ-GTH-HF_k6x6x6` | 151.7 | 73.5 | 3.48 | 3.43 | 0.003 | 0.001 | - | - |
 | `rpa_Si_cc-pVTZ-GTH-HF_k6x6x6` | 22.1 | 12.4 | 2.34 | 2.31 | -0.002 | 0.001 | - | - |
+
+`d_lP_speedup_31_cases.png` shows the d_lP time of the current CP2K master divided by the d_lP time of the pull request for all 31 test cases (one Noctua 2 node, 16 MPI ranks x 8 threads); it is made by `scripts/plot_d_lP_speedup.py` from `times_31.txt`.
